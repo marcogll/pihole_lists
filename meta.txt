@@ -1,0 +1,8 @@
+business.facebook.com
+adsmanager.facebook.com
+ads.facebook.com
+graph.facebook.com
+pixel.facebook.com
+an.facebook.com
+advertising.facebook.com
+analytics.facebook.com
